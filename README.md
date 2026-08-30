@@ -57,7 +57,7 @@ I build **enterprise automation and AI agents** at the intersection of the Micro
 
 ## 🌱 Currently Learning
 
-Going deeper on multi-agent frameworks and agent tooling — **CrewAI**, the **Claude Agent SDK**, plus **OpenClaw** and other emerging frameworks. Always experimenting with how agents, low-code, and enterprise data fit together.
+Going deeper on multi-agent frameworks and agent tooling — **CrewAI**, the **Claude Agent SDK**, and other emerging agent frameworks. Always experimenting with how agents, low-code, and enterprise data fit together.
 
 ---
 
